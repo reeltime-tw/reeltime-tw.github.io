@@ -66,13 +66,6 @@
  ],
  "sources": [
   {
-   "key": "樂聲",
-   "chain": "樂聲",
-   "label": "樂聲",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "美麗華",
    "chain": "美麗華",
    "label": "美麗華",
@@ -125,6 +118,13 @@
    "key": "in89",
    "chain": "in89",
    "label": "in89",
+   "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "樂聲",
+   "chain": "樂聲",
+   "label": "樂聲",
    "status": "ok",
    "pages": 1
   },
@@ -283,18 +283,18 @@
    "pages": 2
   },
   {
-   "key": "其他影城:王牌映画影城",
-   "chain": "其他影城",
-   "label": "王牌映画影城",
-   "status": "ok",
-   "pages": 5
-  },
-  {
    "key": "其他影城:中山73影視藝文空間",
    "chain": "其他影城",
    "label": "中山73影視藝文空間",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:王牌映画影城",
+   "chain": "其他影城",
+   "label": "王牌映画影城",
+   "status": "ok",
+   "pages": 5
   },
   {
    "key": "其他影城:員林影城",
@@ -339,6 +339,13 @@
    "pages": 1
   },
   {
+   "key": "其他影城:全美戲院",
+   "chain": "其他影城",
+   "label": "全美戲院",
+   "status": "ok",
+   "pages": 1
+  },
+  {
    "key": "其他影城:麻豆戲院",
    "chain": "其他影城",
    "label": "麻豆戲院",
@@ -351,13 +358,6 @@
    "label": "高雄環球影城",
    "status": "ok",
    "pages": 3
-  },
-  {
-   "key": "其他影城:全美戲院",
-   "chain": "其他影城",
-   "label": "全美戲院",
-   "status": "ok",
-   "pages": 1
   },
   {
    "key": "其他影城:台鋁影城",
