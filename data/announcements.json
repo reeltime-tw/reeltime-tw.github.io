@@ -104,8 +104,8 @@
    "key": "新光",
    "chain": "新光",
    "label": "新光",
-   "status": "ok",
-   "pages": 2
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "喜樂時代",
@@ -339,18 +339,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:全美戲院",
-   "chain": "其他影城",
-   "label": "全美戲院",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:麻豆戲院",
    "chain": "其他影城",
    "label": "麻豆戲院",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:全美戲院",
+   "chain": "其他影城",
+   "label": "全美戲院",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "其他影城:高雄環球影城",
