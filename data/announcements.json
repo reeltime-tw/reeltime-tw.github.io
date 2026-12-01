@@ -104,8 +104,8 @@
    "key": "新光",
    "chain": "新光",
    "label": "新光",
-   "status": "error",
-   "pages": 1
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "喜樂時代",
@@ -213,18 +213,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:景美佳佳戲院",
-   "chain": "其他影城",
-   "label": "景美佳佳戲院",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:星橋國際影城",
    "chain": "其他影城",
    "label": "星橋國際影城",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "其他影城:景美佳佳戲院",
+   "chain": "其他影城",
+   "label": "景美佳佳戲院",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:威尼斯影城",
@@ -248,13 +248,6 @@
    "pages": 0
   },
   {
-   "key": "其他影城:百老匯影城竹北店",
-   "chain": "其他影城",
-   "label": "百老匯影城竹北店",
-   "status": "ok",
-   "pages": 3
-  },
-  {
    "key": "其他影城:日日新影城",
    "chain": "其他影城",
    "label": "日日新影城",
@@ -267,6 +260,13 @@
    "label": "親親戲院",
    "status": "error",
    "pages": 1
+  },
+  {
+   "key": "其他影城:百老匯影城竹北店",
+   "chain": "其他影城",
+   "label": "百老匯影城竹北店",
+   "status": "ok",
+   "pages": 3
   },
   {
    "key": "其他影城:全球影城",
@@ -283,18 +283,18 @@
    "pages": 2
   },
   {
-   "key": "其他影城:中山73影視藝文空間",
-   "chain": "其他影城",
-   "label": "中山73影視藝文空間",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:王牌映画影城",
    "chain": "其他影城",
    "label": "王牌映画影城",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "其他影城:中山73影視藝文空間",
+   "chain": "其他影城",
+   "label": "中山73影視藝文空間",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:員林影城",
@@ -332,6 +332,13 @@
    "pages": 1
   },
   {
+   "key": "其他影城:全美戲院",
+   "chain": "其他影城",
+   "label": "全美戲院",
+   "status": "ok",
+   "pages": 1
+  },
+  {
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
@@ -344,13 +351,6 @@
    "label": "麻豆戲院",
    "status": "skipped-social",
    "pages": 0
-  },
-  {
-   "key": "其他影城:全美戲院",
-   "chain": "其他影城",
-   "label": "全美戲院",
-   "status": "ok",
-   "pages": 1
   },
   {
    "key": "其他影城:高雄環球影城",
