@@ -164,18 +164,18 @@
    "pages": 4
   },
   {
-   "key": "其他影城:光點華山電影館",
-   "chain": "其他影城",
-   "label": "光點華山電影館",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:百老匯影城公館店",
    "chain": "其他影城",
    "label": "百老匯影城公館店",
    "status": "ok",
    "pages": 3
+  },
+  {
+   "key": "其他影城:光點華山電影館",
+   "chain": "其他影城",
+   "label": "光點華山電影館",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "其他影城:光點台北電影院",
@@ -353,18 +353,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:台鋁影城",
-   "chain": "其他影城",
-   "label": "台鋁影城",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:高雄環球影城",
    "chain": "其他影城",
    "label": "高雄環球影城",
    "status": "ok",
    "pages": 3
+  },
+  {
+   "key": "其他影城:台鋁影城",
+   "chain": "其他影城",
+   "label": "台鋁影城",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:高雄市電影館",
