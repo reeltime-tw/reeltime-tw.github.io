@@ -17,9 +17,9 @@
    "key": "美麗華",
    "kind": "once",
    "at": "2026-12-14T18:00",
-   "text": "購票服務 12/14(一)18:00後開放 12/16-12/22 數位版、Dolby Cinem",
+   "text": "購票服務 12/14(一)18:00後開放 12/16-12/23 數位版、Dolby Cinem",
    "rangeFrom": "2026-12-16",
-   "rangeTo": "2026-12-22",
+   "rangeTo": "2026-12-23",
    "source": "https://www.miramarcinemas.tw/Home/startordertime"
   },
   {
@@ -143,17 +143,17 @@
    "pages": 2
   },
   {
-   "key": "其他影城:總督影城",
-   "chain": "其他影城",
-   "label": "總督影城",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:哈拉影城",
    "chain": "其他影城",
    "label": "哈拉影城",
    "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:總督影城",
+   "chain": "其他影城",
+   "label": "總督影城",
+   "status": "error",
    "pages": 1
   },
   {
@@ -241,13 +241,6 @@
    "pages": 0
   },
   {
-   "key": "其他影城:中壢光影電影館",
-   "chain": "其他影城",
-   "label": "中壢光影電影館",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:百老匯影城竹北店",
    "chain": "其他影城",
    "label": "百老匯影城竹北店",
@@ -260,6 +253,13 @@
    "label": "日日新影城",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "其他影城:中壢光影電影館",
+   "chain": "其他影城",
+   "label": "中壢光影電影館",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:親親戲院",
