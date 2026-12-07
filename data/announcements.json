@@ -66,13 +66,6 @@
  ],
  "sources": [
   {
-   "key": "樂聲",
-   "chain": "樂聲",
-   "label": "樂聲",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "美麗華",
    "chain": "美麗華",
    "label": "美麗華",
@@ -125,6 +118,13 @@
    "key": "in89",
    "chain": "in89",
    "label": "in89",
+   "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "樂聲",
+   "chain": "樂聲",
+   "label": "樂聲",
    "status": "ok",
    "pages": 1
   },
@@ -241,18 +241,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:百老匯影城竹北店",
-   "chain": "其他影城",
-   "label": "百老匯影城竹北店",
-   "status": "ok",
-   "pages": 3
-  },
-  {
    "key": "其他影城:中壢光影電影館",
    "chain": "其他影城",
    "label": "中壢光影電影館",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:百老匯影城竹北店",
+   "chain": "其他影城",
+   "label": "百老匯影城竹北店",
+   "status": "ok",
+   "pages": 3
   },
   {
    "key": "其他影城:日日新影城",
@@ -262,17 +262,17 @@
    "pages": 1
   },
   {
-   "key": "其他影城:全球影城",
-   "chain": "其他影城",
-   "label": "全球影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:親親戲院",
    "chain": "其他影城",
    "label": "親親戲院",
    "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:全球影城",
+   "chain": "其他影城",
+   "label": "全球影城",
+   "status": "ok",
    "pages": 1
   },
   {
