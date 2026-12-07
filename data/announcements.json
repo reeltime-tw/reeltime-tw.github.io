@@ -111,7 +111,7 @@
    "key": "喜樂時代",
    "chain": "喜樂時代",
    "label": "喜樂時代",
-   "status": "ok",
+   "status": "error",
    "pages": 1
   },
   {
@@ -129,13 +129,6 @@
    "pages": 1
   },
   {
-   "key": "其他影城:誠品電影院",
-   "chain": "其他影城",
-   "label": "誠品電影院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:微風影城",
    "chain": "其他影城",
    "label": "微風影城",
@@ -143,10 +136,10 @@
    "pages": 2
   },
   {
-   "key": "其他影城:哈拉影城",
+   "key": "其他影城:誠品電影院",
    "chain": "其他影城",
-   "label": "哈拉影城",
-   "status": "ok",
+   "label": "誠品電影院",
+   "status": "error",
    "pages": 1
   },
   {
@@ -154,6 +147,13 @@
    "chain": "其他影城",
    "label": "總督影城",
    "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:哈拉影城",
+   "chain": "其他影城",
+   "label": "哈拉影城",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -335,7 +335,7 @@
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
-   "status": "ok",
+   "status": "error",
    "pages": 1
   },
   {
