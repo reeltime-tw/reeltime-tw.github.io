@@ -111,7 +111,7 @@
    "key": "喜樂時代",
    "chain": "喜樂時代",
    "label": "喜樂時代",
-   "status": "error",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -262,17 +262,17 @@
    "pages": 1
   },
   {
-   "key": "其他影城:親親戲院",
-   "chain": "其他影城",
-   "label": "親親戲院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:全球影城",
    "chain": "其他影城",
    "label": "全球影城",
    "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:親親戲院",
+   "chain": "其他影城",
+   "label": "親親戲院",
+   "status": "error",
    "pages": 1
   },
   {
@@ -290,18 +290,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:王牌映画影城",
-   "chain": "其他影城",
-   "label": "王牌映画影城",
-   "status": "ok",
-   "pages": 5
-  },
-  {
    "key": "其他影城:員林影城",
    "chain": "其他影城",
    "label": "員林影城",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:王牌映画影城",
+   "chain": "其他影城",
+   "label": "王牌映画影城",
+   "status": "ok",
+   "pages": 5
   },
   {
    "key": "其他影城:環球中華影城",
@@ -335,7 +335,7 @@
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
-   "status": "error",
+   "status": "ok",
    "pages": 1
   },
   {
