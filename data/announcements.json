@@ -129,13 +129,6 @@
    "pages": 1
   },
   {
-   "key": "其他影城:微風影城",
-   "chain": "其他影城",
-   "label": "微風影城",
-   "status": "ok",
-   "pages": 2
-  },
-  {
    "key": "其他影城:誠品電影院",
    "chain": "其他影城",
    "label": "誠品電影院",
@@ -143,9 +136,9 @@
    "pages": 1
   },
   {
-   "key": "其他影城:總督影城",
+   "key": "其他影城:微風影城",
    "chain": "其他影城",
-   "label": "總督影城",
+   "label": "微風影城",
    "status": "ok",
    "pages": 2
   },
@@ -155,6 +148,13 @@
    "label": "哈拉影城",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "其他影城:總督影城",
+   "chain": "其他影城",
+   "label": "總督影城",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "其他影城:真善美戲院",
@@ -290,18 +290,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:員林影城",
-   "chain": "其他影城",
-   "label": "員林影城",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:王牌映画影城",
    "chain": "其他影城",
    "label": "王牌映画影城",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "其他影城:員林影城",
+   "chain": "其他影城",
+   "label": "員林影城",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:環球中華影城",
