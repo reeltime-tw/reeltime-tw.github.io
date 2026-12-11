@@ -5,19 +5,8 @@
    "label": "美麗華",
    "key": "美麗華",
    "kind": "once",
-   "at": "2026-12-09T18:00",
-   "text": "*** 12/09(三)18:00後開放 12/11-12/15 數位版、Dolby Cinem",
-   "rangeFrom": "2026-12-11",
-   "rangeTo": "2026-12-15",
-   "source": "https://www.miramarcinemas.tw/Home/startordertime"
-  },
-  {
-   "chain": "美麗華",
-   "label": "美麗華",
-   "key": "美麗華",
-   "kind": "once",
    "at": "2026-12-14T18:00",
-   "text": "購票服務 12/14(一)18:00後開放 12/16-12/23 數位版、Dolby Cinem",
+   "text": "*** 12/14(一)18:00後開放 12/16-12/23 數位版、Dolby Cinem",
    "rangeFrom": "2026-12-16",
    "rangeTo": "2026-12-23",
    "source": "https://www.miramarcinemas.tw/Home/startordertime"
@@ -31,6 +20,17 @@
    "text": "購票服務 12/22(二)18:00後開放 12/24-12/30 數位版、Dolby Cinem",
    "rangeFrom": "2026-12-24",
    "rangeTo": "2026-12-30",
+   "source": "https://www.miramarcinemas.tw/Home/startordertime"
+  },
+  {
+   "chain": "美麗華",
+   "label": "美麗華",
+   "key": "美麗華",
+   "kind": "once",
+   "at": "2026-12-29T18:00",
+   "text": "購票服務 12/29(二)18:00後開放 12/31-1/5 數位版、Dolby Cinema、",
+   "rangeFrom": "2026-12-31",
+   "rangeTo": "2027-01-05",
    "source": "https://www.miramarcinemas.tw/Home/startordertime"
   },
   {
@@ -104,8 +104,8 @@
    "key": "新光",
    "chain": "新光",
    "label": "新光",
-   "status": "error",
-   "pages": 1
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "喜樂時代",
@@ -290,18 +290,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:王牌映画影城",
-   "chain": "其他影城",
-   "label": "王牌映画影城",
-   "status": "ok",
-   "pages": 5
-  },
-  {
    "key": "其他影城:員林影城",
    "chain": "其他影城",
    "label": "員林影城",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:王牌映画影城",
+   "chain": "其他影城",
+   "label": "王牌映画影城",
+   "status": "ok",
+   "pages": 5
   },
   {
    "key": "其他影城:環球中華影城",
