@@ -104,8 +104,8 @@
    "key": "新光",
    "chain": "新光",
    "label": "新光",
-   "status": "ok",
-   "pages": 2
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "喜樂時代",
@@ -335,7 +335,7 @@
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
-   "status": "error",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -381,6 +381,13 @@
    "pages": 4
   },
   {
+   "key": "其他影城:中影屏東影城",
+   "chain": "其他影城",
+   "label": "中影屏東影城",
+   "status": "ok",
+   "pages": 4
+  },
+  {
    "key": "其他影城:宜蘭日新戲院",
    "chain": "其他影城",
    "label": "宜蘭日新戲院",
@@ -407,13 +414,6 @@
    "label": "花蓮鐵道電影院",
    "status": "ok",
    "pages": 2
-  },
-  {
-   "key": "其他影城:中影屏東影城",
-   "chain": "其他影城",
-   "label": "中影屏東影城",
-   "status": "ok",
-   "pages": 4
   }
  ]
 }
