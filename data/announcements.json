@@ -129,18 +129,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:誠品電影院",
-   "chain": "其他影城",
-   "label": "誠品電影院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:微風影城",
    "chain": "其他影城",
    "label": "微風影城",
    "status": "ok",
    "pages": 2
+  },
+  {
+   "key": "其他影城:誠品電影院",
+   "chain": "其他影城",
+   "label": "誠品電影院",
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "其他影城:總督影城",
@@ -241,18 +241,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:中壢光影電影館",
-   "chain": "其他影城",
-   "label": "中壢光影電影館",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:百老匯影城竹北店",
    "chain": "其他影城",
    "label": "百老匯影城竹北店",
    "status": "ok",
    "pages": 3
+  },
+  {
+   "key": "其他影城:中壢光影電影館",
+   "chain": "其他影城",
+   "label": "中壢光影電影館",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:日日新影城",
@@ -318,17 +318,17 @@
    "pages": 1
   },
   {
-   "key": "其他影城:嘉年華戲院",
-   "chain": "其他影城",
-   "label": "嘉年華戲院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:埔里山明影城",
    "chain": "其他影城",
    "label": "埔里山明影城",
    "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:嘉年華戲院",
+   "chain": "其他影城",
+   "label": "嘉年華戲院",
+   "status": "error",
    "pages": 1
   },
   {
