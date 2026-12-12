@@ -66,13 +66,6 @@
  ],
  "sources": [
   {
-   "key": "樂聲",
-   "chain": "樂聲",
-   "label": "樂聲",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "美麗華",
    "chain": "美麗華",
    "label": "美麗華",
@@ -129,11 +122,11 @@
    "pages": 1
   },
   {
-   "key": "其他影城:微風影城",
-   "chain": "其他影城",
-   "label": "微風影城",
+   "key": "樂聲",
+   "chain": "樂聲",
+   "label": "樂聲",
    "status": "ok",
-   "pages": 2
+   "pages": 1
   },
   {
    "key": "其他影城:誠品電影院",
@@ -141,6 +134,13 @@
    "label": "誠品電影院",
    "status": "error",
    "pages": 1
+  },
+  {
+   "key": "其他影城:微風影城",
+   "chain": "其他影城",
+   "label": "微風影城",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "其他影城:總督影城",
@@ -241,13 +241,6 @@
    "pages": 0
   },
   {
-   "key": "其他影城:百老匯影城竹北店",
-   "chain": "其他影城",
-   "label": "百老匯影城竹北店",
-   "status": "ok",
-   "pages": 3
-  },
-  {
    "key": "其他影城:中壢光影電影館",
    "chain": "其他影城",
    "label": "中壢光影電影館",
@@ -255,9 +248,23 @@
    "pages": 0
   },
   {
+   "key": "其他影城:百老匯影城竹北店",
+   "chain": "其他影城",
+   "label": "百老匯影城竹北店",
+   "status": "ok",
+   "pages": 3
+  },
+  {
    "key": "其他影城:日日新影城",
    "chain": "其他影城",
    "label": "日日新影城",
+   "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:全球影城",
+   "chain": "其他影城",
+   "label": "全球影城",
    "status": "ok",
    "pages": 1
   },
@@ -269,13 +276,6 @@
    "pages": 1
   },
   {
-   "key": "其他影城:全球影城",
-   "chain": "其他影城",
-   "label": "全球影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:時代數位3D影城",
    "chain": "其他影城",
    "label": "時代數位3D影城",
@@ -283,18 +283,18 @@
    "pages": 2
   },
   {
-   "key": "其他影城:中山73影視藝文空間",
-   "chain": "其他影城",
-   "label": "中山73影視藝文空間",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:王牌映画影城",
    "chain": "其他影城",
    "label": "王牌映画影城",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "其他影城:中山73影視藝文空間",
+   "chain": "其他影城",
+   "label": "中山73影視藝文空間",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:員林影城",
@@ -335,7 +335,7 @@
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
-   "status": "ok",
+   "status": "error",
    "pages": 1
   },
   {
@@ -353,18 +353,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:台鋁影城",
-   "chain": "其他影城",
-   "label": "台鋁影城",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:高雄環球影城",
    "chain": "其他影城",
    "label": "高雄環球影城",
    "status": "ok",
    "pages": 3
+  },
+  {
+   "key": "其他影城:台鋁影城",
+   "chain": "其他影城",
+   "label": "台鋁影城",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:高雄市電影館",
