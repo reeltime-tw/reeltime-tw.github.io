@@ -192,18 +192,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:府中15",
-   "chain": "其他影城",
-   "label": "府中15",
-   "status": "ok",
-   "pages": 3
-  },
-  {
    "key": "其他影城:三重天台戲院",
    "chain": "其他影城",
    "label": "三重天台戲院",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "其他影城:府中15",
+   "chain": "其他影城",
+   "label": "府中15",
+   "status": "ok",
+   "pages": 3
   },
   {
    "key": "其他影城:國家電影及視聽文化中心",
@@ -213,18 +213,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:星橋國際影城",
-   "chain": "其他影城",
-   "label": "星橋國際影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:景美佳佳戲院",
    "chain": "其他影城",
    "label": "景美佳佳戲院",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:星橋國際影城",
+   "chain": "其他影城",
+   "label": "星橋國際影城",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "其他影城:威尼斯影城",
@@ -269,18 +269,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:時代數位3D影城",
-   "chain": "其他影城",
-   "label": "時代數位3D影城",
-   "status": "ok",
-   "pages": 2
-  },
-  {
    "key": "其他影城:全球影城",
    "chain": "其他影城",
    "label": "全球影城",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "其他影城:時代數位3D影城",
+   "chain": "其他影城",
+   "label": "時代數位3D影城",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "其他影城:中山73影視藝文空間",
@@ -335,7 +335,7 @@
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
-   "status": "error",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -346,18 +346,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:高雄環球影城",
-   "chain": "其他影城",
-   "label": "高雄環球影城",
-   "status": "ok",
-   "pages": 3
-  },
-  {
    "key": "其他影城:麻豆戲院",
    "chain": "其他影城",
    "label": "麻豆戲院",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:高雄環球影城",
+   "chain": "其他影城",
+   "label": "高雄環球影城",
+   "status": "ok",
+   "pages": 3
   },
   {
    "key": "其他影城:台鋁影城",
