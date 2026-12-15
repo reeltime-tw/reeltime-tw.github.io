@@ -153,7 +153,7 @@
    "key": "其他影城:哈拉影城",
    "chain": "其他影城",
    "label": "哈拉影城",
-   "status": "ok",
+   "status": "error",
    "pages": 1
   },
   {
@@ -206,18 +206,18 @@
    "pages": 3
   },
   {
-   "key": "其他影城:國家電影及視聽文化中心",
-   "chain": "其他影城",
-   "label": "國家電影及視聽文化中心",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:景美佳佳戲院",
    "chain": "其他影城",
    "label": "景美佳佳戲院",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:國家電影及視聽文化中心",
+   "chain": "其他影城",
+   "label": "國家電影及視聽文化中心",
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "其他影城:星橋國際影城",
@@ -255,13 +255,6 @@
    "pages": 3
   },
   {
-   "key": "其他影城:日日新影城",
-   "chain": "其他影城",
-   "label": "日日新影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:親親戲院",
    "chain": "其他影城",
    "label": "親親戲院",
@@ -272,6 +265,13 @@
    "key": "其他影城:全球影城",
    "chain": "其他影城",
    "label": "全球影城",
+   "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:日日新影城",
+   "chain": "其他影城",
+   "label": "日日新影城",
    "status": "ok",
    "pages": 1
   },
@@ -318,17 +318,17 @@
    "pages": 1
   },
   {
-   "key": "其他影城:埔里山明影城",
-   "chain": "其他影城",
-   "label": "埔里山明影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:嘉年華戲院",
    "chain": "其他影城",
    "label": "嘉年華戲院",
    "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:埔里山明影城",
+   "chain": "其他影城",
+   "label": "埔里山明影城",
+   "status": "ok",
    "pages": 1
   },
   {
