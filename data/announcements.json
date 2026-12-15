@@ -66,13 +66,6 @@
  ],
  "sources": [
   {
-   "key": "樂聲",
-   "chain": "樂聲",
-   "label": "樂聲",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "美麗華",
    "chain": "美麗華",
    "label": "美麗華",
@@ -129,11 +122,11 @@
    "pages": 1
   },
   {
-   "key": "其他影城:微風影城",
-   "chain": "其他影城",
-   "label": "微風影城",
+   "key": "樂聲",
+   "chain": "樂聲",
+   "label": "樂聲",
    "status": "ok",
-   "pages": 2
+   "pages": 1
   },
   {
    "key": "其他影城:誠品電影院",
@@ -141,6 +134,13 @@
    "label": "誠品電影院",
    "status": "error",
    "pages": 1
+  },
+  {
+   "key": "其他影城:微風影城",
+   "chain": "其他影城",
+   "label": "微風影城",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "其他影城:總督影城",
@@ -335,7 +335,7 @@
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
-   "status": "ok",
+   "status": "error",
    "pages": 1
   },
   {
