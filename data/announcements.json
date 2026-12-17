@@ -143,6 +143,13 @@
    "pages": 2
   },
   {
+   "key": "其他影城:哈拉影城",
+   "chain": "其他影城",
+   "label": "哈拉影城",
+   "status": "ok",
+   "pages": 1
+  },
+  {
    "key": "其他影城:總督影城",
    "chain": "其他影城",
    "label": "總督影城",
@@ -150,25 +157,18 @@
    "pages": 2
   },
   {
-   "key": "其他影城:哈拉影城",
-   "chain": "其他影城",
-   "label": "哈拉影城",
-   "status": "error",
-   "pages": 1
-  },
-  {
-   "key": "其他影城:光點華山電影館",
-   "chain": "其他影城",
-   "label": "光點華山電影館",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:真善美戲院",
    "chain": "其他影城",
    "label": "真善美戲院",
    "status": "ok",
    "pages": 4
+  },
+  {
+   "key": "其他影城:光點華山電影館",
+   "chain": "其他影城",
+   "label": "光點華山電影館",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "其他影城:百老匯影城公館店",
@@ -181,7 +181,7 @@
    "key": "其他影城:光點台北電影院",
    "chain": "其他影城",
    "label": "光點台北電影院",
-   "status": "error",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -290,18 +290,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:王牌映画影城",
-   "chain": "其他影城",
-   "label": "王牌映画影城",
-   "status": "ok",
-   "pages": 5
-  },
-  {
    "key": "其他影城:員林影城",
    "chain": "其他影城",
    "label": "員林影城",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:王牌映画影城",
+   "chain": "其他影城",
+   "label": "王牌映画影城",
+   "status": "ok",
+   "pages": 5
   },
   {
    "key": "其他影城:環球中華影城",
@@ -339,6 +339,13 @@
    "pages": 1
   },
   {
+   "key": "其他影城:麻豆戲院",
+   "chain": "其他影城",
+   "label": "麻豆戲院",
+   "status": "skipped-social",
+   "pages": 0
+  },
+  {
    "key": "其他影城:全美戲院",
    "chain": "其他影城",
    "label": "全美戲院",
@@ -346,9 +353,9 @@
    "pages": 1
   },
   {
-   "key": "其他影城:麻豆戲院",
+   "key": "其他影城:台鋁影城",
    "chain": "其他影城",
-   "label": "麻豆戲院",
+   "label": "台鋁影城",
    "status": "skipped-social",
    "pages": 0
   },
@@ -358,13 +365,6 @@
    "label": "高雄環球影城",
    "status": "ok",
    "pages": 4
-  },
-  {
-   "key": "其他影城:台鋁影城",
-   "chain": "其他影城",
-   "label": "台鋁影城",
-   "status": "skipped-social",
-   "pages": 0
   },
   {
    "key": "其他影城:高雄市電影館",
