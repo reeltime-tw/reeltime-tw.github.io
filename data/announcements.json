@@ -220,17 +220,17 @@
    "pages": 0
   },
   {
-   "key": "其他影城:星橋國際影城",
-   "chain": "其他影城",
-   "label": "星橋國際影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:威尼斯影城",
    "chain": "其他影城",
    "label": "威尼斯影城",
    "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:星橋國際影城",
+   "chain": "其他影城",
+   "label": "星橋國際影城",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -353,18 +353,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:高雄環球影城",
-   "chain": "其他影城",
-   "label": "高雄環球影城",
-   "status": "ok",
-   "pages": 4
-  },
-  {
    "key": "其他影城:台鋁影城",
    "chain": "其他影城",
    "label": "台鋁影城",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:高雄環球影城",
+   "chain": "其他影城",
+   "label": "高雄環球影城",
+   "status": "ok",
+   "pages": 4
   },
   {
    "key": "其他影城:高雄市電影館",
@@ -381,18 +381,18 @@
    "pages": 4
   },
   {
-   "key": "其他影城:宜蘭日新戲院",
-   "chain": "其他影城",
-   "label": "宜蘭日新戲院",
-   "status": "ok",
-   "pages": 3
-  },
-  {
    "key": "其他影城:中影屏東影城",
    "chain": "其他影城",
    "label": "中影屏東影城",
    "status": "ok",
    "pages": 4
+  },
+  {
+   "key": "其他影城:宜蘭日新戲院",
+   "chain": "其他影城",
+   "label": "宜蘭日新戲院",
+   "status": "ok",
+   "pages": 3
   },
   {
    "key": "其他影城:日新戲院-統一廳",
