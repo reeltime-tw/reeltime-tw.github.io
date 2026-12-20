@@ -262,13 +262,6 @@
    "pages": 1
   },
   {
-   "key": "其他影城:親親戲院",
-   "chain": "其他影城",
-   "label": "親親戲院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:全球影城",
    "chain": "其他影城",
    "label": "全球影城",
@@ -276,11 +269,11 @@
    "pages": 1
   },
   {
-   "key": "其他影城:中山73影視藝文空間",
+   "key": "其他影城:親親戲院",
    "chain": "其他影城",
-   "label": "中山73影視藝文空間",
-   "status": "skipped-social",
-   "pages": 0
+   "label": "親親戲院",
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "其他影城:時代數位3D影城",
@@ -288,6 +281,13 @@
    "label": "時代數位3D影城",
    "status": "ok",
    "pages": 2
+  },
+  {
+   "key": "其他影城:中山73影視藝文空間",
+   "chain": "其他影城",
+   "label": "中山73影視藝文空間",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:王牌映画影城",
@@ -325,13 +325,6 @@
    "pages": 1
   },
   {
-   "key": "其他影城:嘉年華戲院",
-   "chain": "其他影城",
-   "label": "嘉年華戲院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
@@ -339,10 +332,10 @@
    "pages": 1
   },
   {
-   "key": "其他影城:全美戲院",
+   "key": "其他影城:嘉年華戲院",
    "chain": "其他影城",
-   "label": "全美戲院",
-   "status": "ok",
+   "label": "嘉年華戲院",
+   "status": "error",
    "pages": 1
   },
   {
@@ -358,6 +351,13 @@
    "label": "高雄環球影城",
    "status": "ok",
    "pages": 4
+  },
+  {
+   "key": "其他影城:全美戲院",
+   "chain": "其他影城",
+   "label": "全美戲院",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "其他影城:台鋁影城",
