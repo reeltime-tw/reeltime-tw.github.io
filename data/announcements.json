@@ -1,36 +1,6 @@
 {
  "items": [
   {
-   "chain": "美麗新",
-   "label": "美麗新",
-   "key": "美麗新",
-   "kind": "weekly",
-   "dow": 3,
-   "time": "18:00",
-   "text": "週五上映之電影,於當週三下午18:00後公布場次,開放當週五至下週四之場次訂購票。 週三上映之電影",
-   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
-  },
-  {
-   "chain": "美麗新",
-   "label": "美麗新",
-   "key": "美麗新",
-   "kind": "weekly",
-   "dow": 1,
-   "time": "18:00",
-   "text": "週三上映之電影,於當週一下午18:00後公布場次,開放當週三及週四之場次訂購票。 週四上映之電影,",
-   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
-  },
-  {
-   "chain": "美麗新",
-   "label": "美麗新",
-   "key": "美麗新",
-   "kind": "weekly",
-   "dow": 2,
-   "time": "18:00",
-   "text": "週四上映之電影,於當週二下午18:00後公布場次,開放當週四之場次訂購票。 如因預售或連續假期影響",
-   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
-  },
-  {
    "chain": "美麗華",
    "label": "美麗華",
    "key": "美麗華",
@@ -62,22 +32,52 @@
    "rangeFrom": "2027-01-06",
    "rangeTo": "2027-01-14",
    "source": "https://www.miramarcinemas.tw/Home/startordertime"
+  },
+  {
+   "chain": "美麗新",
+   "label": "美麗新",
+   "key": "美麗新",
+   "kind": "weekly",
+   "dow": 3,
+   "time": "18:00",
+   "text": "週五上映之電影,於當週三下午18:00後公布場次,開放當週五至下週四之場次訂購票。 週三上映之電影",
+   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
+  },
+  {
+   "chain": "美麗新",
+   "label": "美麗新",
+   "key": "美麗新",
+   "kind": "weekly",
+   "dow": 1,
+   "time": "18:00",
+   "text": "週三上映之電影,於當週一下午18:00後公布場次,開放當週三及週四之場次訂購票。 週四上映之電影,",
+   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
+  },
+  {
+   "chain": "美麗新",
+   "label": "美麗新",
+   "key": "美麗新",
+   "kind": "weekly",
+   "dow": 2,
+   "time": "18:00",
+   "text": "週四上映之電影,於當週二下午18:00後公布場次,開放當週四之場次訂購票。 如因預售或連續假期影響",
+   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
   }
  ],
  "sources": [
-  {
-   "key": "美麗新",
-   "chain": "美麗新",
-   "label": "美麗新",
-   "status": "ok",
-   "pages": 2
-  },
   {
    "key": "美麗華",
    "chain": "美麗華",
    "label": "美麗華",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "美麗新",
+   "chain": "美麗新",
+   "label": "美麗新",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "威秀",
@@ -129,18 +129,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:誠品電影院",
-   "chain": "其他影城",
-   "label": "誠品電影院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:微風影城",
    "chain": "其他影城",
    "label": "微風影城",
    "status": "ok",
    "pages": 2
+  },
+  {
+   "key": "其他影城:誠品電影院",
+   "chain": "其他影城",
+   "label": "誠品電影院",
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "其他影城:總督影城",
@@ -225,6 +225,97 @@
    "label": "星橋國際影城",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "其他影城:嘉年華戲院",
+   "chain": "其他影城",
+   "label": "嘉年華戲院",
+   "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:南台電影城",
+   "chain": "其他影城",
+   "label": "南台電影城",
+   "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:全美戲院",
+   "chain": "其他影城",
+   "label": "全美戲院",
+   "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:麻豆戲院",
+   "chain": "其他影城",
+   "label": "麻豆戲院",
+   "status": "skipped-social",
+   "pages": 0
+  },
+  {
+   "key": "其他影城:高雄環球影城",
+   "chain": "其他影城",
+   "label": "高雄環球影城",
+   "status": "ok",
+   "pages": 4
+  },
+  {
+   "key": "其他影城:台鋁影城",
+   "chain": "其他影城",
+   "label": "台鋁影城",
+   "status": "skipped-social",
+   "pages": 0
+  },
+  {
+   "key": "其他影城:高雄市電影館",
+   "chain": "其他影城",
+   "label": "高雄市電影館",
+   "status": "ok",
+   "pages": 5
+  },
+  {
+   "key": "其他影城:內惟藝術中心",
+   "chain": "其他影城",
+   "label": "內惟藝術中心",
+   "status": "ok",
+   "pages": 4
+  },
+  {
+   "key": "其他影城:中影屏東影城",
+   "chain": "其他影城",
+   "label": "中影屏東影城",
+   "status": "ok",
+   "pages": 4
+  },
+  {
+   "key": "其他影城:宜蘭日新戲院",
+   "chain": "其他影城",
+   "label": "宜蘭日新戲院",
+   "status": "ok",
+   "pages": 3
+  },
+  {
+   "key": "其他影城:日新戲院-統一廳",
+   "chain": "其他影城",
+   "label": "日新戲院-統一廳",
+   "status": "ok",
+   "pages": 3
+  },
+  {
+   "key": "其他影城:新月豪華影城",
+   "chain": "其他影城",
+   "label": "新月豪華影城",
+   "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:花蓮鐵道電影院",
+   "chain": "其他影城",
+   "label": "花蓮鐵道電影院",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "其他影城:威尼斯影城",
@@ -323,97 +414,6 @@
    "label": "埔里山明影城",
    "status": "ok",
    "pages": 1
-  },
-  {
-   "key": "其他影城:嘉年華戲院",
-   "chain": "其他影城",
-   "label": "嘉年華戲院",
-   "status": "error",
-   "pages": 1
-  },
-  {
-   "key": "其他影城:南台電影城",
-   "chain": "其他影城",
-   "label": "南台電影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
-   "key": "其他影城:全美戲院",
-   "chain": "其他影城",
-   "label": "全美戲院",
-   "status": "ok",
-   "pages": 1
-  },
-  {
-   "key": "其他影城:麻豆戲院",
-   "chain": "其他影城",
-   "label": "麻豆戲院",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
-   "key": "其他影城:高雄環球影城",
-   "chain": "其他影城",
-   "label": "高雄環球影城",
-   "status": "ok",
-   "pages": 4
-  },
-  {
-   "key": "其他影城:台鋁影城",
-   "chain": "其他影城",
-   "label": "台鋁影城",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
-   "key": "其他影城:高雄市電影館",
-   "chain": "其他影城",
-   "label": "高雄市電影館",
-   "status": "ok",
-   "pages": 5
-  },
-  {
-   "key": "其他影城:內惟藝術中心",
-   "chain": "其他影城",
-   "label": "內惟藝術中心",
-   "status": "ok",
-   "pages": 4
-  },
-  {
-   "key": "其他影城:中影屏東影城",
-   "chain": "其他影城",
-   "label": "中影屏東影城",
-   "status": "ok",
-   "pages": 4
-  },
-  {
-   "key": "其他影城:宜蘭日新戲院",
-   "chain": "其他影城",
-   "label": "宜蘭日新戲院",
-   "status": "ok",
-   "pages": 3
-  },
-  {
-   "key": "其他影城:日新戲院-統一廳",
-   "chain": "其他影城",
-   "label": "日新戲院-統一廳",
-   "status": "ok",
-   "pages": 3
-  },
-  {
-   "key": "其他影城:新月豪華影城",
-   "chain": "其他影城",
-   "label": "新月豪華影城",
-   "status": "error",
-   "pages": 1
-  },
-  {
-   "key": "其他影城:花蓮鐵道電影院",
-   "chain": "其他影城",
-   "label": "花蓮鐵道電影院",
-   "status": "ok",
-   "pages": 2
   }
  ]
 }
