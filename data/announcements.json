@@ -1,36 +1,6 @@
 {
  "items": [
   {
-   "chain": "美麗新",
-   "label": "美麗新",
-   "key": "美麗新",
-   "kind": "weekly",
-   "dow": 3,
-   "time": "18:00",
-   "text": "週五上映之電影,於當週三下午18:00後公布場次,開放當週五至下週四之場次訂購票。 週三上映之電影",
-   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
-  },
-  {
-   "chain": "美麗新",
-   "label": "美麗新",
-   "key": "美麗新",
-   "kind": "weekly",
-   "dow": 1,
-   "time": "18:00",
-   "text": "週三上映之電影,於當週一下午18:00後公布場次,開放當週三及週四之場次訂購票。 週四上映之電影,",
-   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
-  },
-  {
-   "chain": "美麗新",
-   "label": "美麗新",
-   "key": "美麗新",
-   "kind": "weekly",
-   "dow": 2,
-   "time": "18:00",
-   "text": "週四上映之電影,於當週二下午18:00後公布場次,開放當週四之場次訂購票。 如因預售或連續假期影響",
-   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
-  },
-  {
    "chain": "美麗華",
    "label": "美麗華",
    "key": "美麗華",
@@ -73,22 +43,52 @@
    "rangeFrom": "2027-01-06",
    "rangeTo": "2027-01-14",
    "source": "https://www.miramarcinemas.tw/Home/startordertime"
+  },
+  {
+   "chain": "美麗新",
+   "label": "美麗新",
+   "key": "美麗新",
+   "kind": "weekly",
+   "dow": 3,
+   "time": "18:00",
+   "text": "週五上映之電影,於當週三下午18:00後公布場次,開放當週五至下週四之場次訂購票。 週三上映之電影",
+   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
+  },
+  {
+   "chain": "美麗新",
+   "label": "美麗新",
+   "key": "美麗新",
+   "kind": "weekly",
+   "dow": 1,
+   "time": "18:00",
+   "text": "週三上映之電影,於當週一下午18:00後公布場次,開放當週三及週四之場次訂購票。 週四上映之電影,",
+   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
+  },
+  {
+   "chain": "美麗新",
+   "label": "美麗新",
+   "key": "美麗新",
+   "kind": "weekly",
+   "dow": 2,
+   "time": "18:00",
+   "text": "週四上映之電影,於當週二下午18:00後公布場次,開放當週四之場次訂購票。 如因預售或連續假期影響",
+   "source": "https://www.miranewcinemas.com/Booking/StartOrderTime"
   }
  ],
  "sources": [
-  {
-   "key": "美麗新",
-   "chain": "美麗新",
-   "label": "美麗新",
-   "status": "ok",
-   "pages": 2
-  },
   {
    "key": "美麗華",
    "chain": "美麗華",
    "label": "美麗華",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "美麗新",
+   "chain": "美麗新",
+   "label": "美麗新",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "威秀",
@@ -217,13 +217,6 @@
    "pages": 3
   },
   {
-   "key": "其他影城:國家電影及視聽文化中心",
-   "chain": "其他影城",
-   "label": "國家電影及視聽文化中心",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:景美佳佳戲院",
    "chain": "其他影城",
    "label": "景美佳佳戲院",
@@ -231,9 +224,9 @@
    "pages": 0
   },
   {
-   "key": "其他影城:威尼斯影城",
+   "key": "其他影城:國家電影及視聽文化中心",
    "chain": "其他影城",
-   "label": "威尼斯影城",
+   "label": "國家電影及視聽文化中心",
    "status": "error",
    "pages": 1
   },
@@ -242,6 +235,13 @@
    "chain": "其他影城",
    "label": "星橋國際影城",
    "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:威尼斯影城",
+   "chain": "其他影城",
+   "label": "威尼斯影城",
+   "status": "error",
    "pages": 1
   },
   {
@@ -301,18 +301,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:員林影城",
-   "chain": "其他影城",
-   "label": "員林影城",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:王牌映画影城",
    "chain": "其他影城",
    "label": "王牌映画影城",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "其他影城:員林影城",
+   "chain": "其他影城",
+   "label": "員林影城",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:環球中華影城",
