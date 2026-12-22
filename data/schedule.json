@@ -50,8 +50,8 @@
    "triggers": [
     {
      "kind": "once",
-     "at": "2026-12-22T18:00",
-     "reason": "官網公告「*** 12/22(二)18:00後開放 12/24-12/30 數位版、Dol」",
+     "at": "2026-12-23T12:00",
+     "reason": "官網公告「日崛起】場次, 將於12/23 (三) 12:00後開放) 12/29(二)18」",
      "source": "https://www.miramarcinemas.tw/Home/startordertime",
      "offsets": [
       10,
@@ -61,7 +61,7 @@
     {
      "kind": "once",
      "at": "2026-12-29T18:00",
-     "reason": "官網公告「購票服務 12/29(二)18:00後開放 12/31-1/5 數位版、Dolb」",
+     "reason": "官網公告「後開放) 12/29(二)18:00後開放 12/31-1/5 數位版、Dolb」",
      "source": "https://www.miramarcinemas.tw/Home/startordertime",
      "offsets": [
       10,
