@@ -222,17 +222,17 @@
    "pages": 3
   },
   {
-   "key": "其他影城:親親戲院",
-   "chain": "其他影城",
-   "label": "親親戲院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:日日新影城",
    "chain": "其他影城",
    "label": "日日新影城",
    "status": "ok",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:親親戲院",
+   "chain": "其他影城",
+   "label": "親親戲院",
+   "status": "error",
    "pages": 1
   },
   {
@@ -257,18 +257,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:員林影城",
-   "chain": "其他影城",
-   "label": "員林影城",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:王牌映画影城",
    "chain": "其他影城",
    "label": "王牌映画影城",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "其他影城:員林影城",
+   "chain": "其他影城",
+   "label": "員林影城",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:環球中華影城",
