@@ -222,17 +222,17 @@
    "pages": 3
   },
   {
-   "key": "其他影城:日日新影城",
-   "chain": "其他影城",
-   "label": "日日新影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:親親戲院",
    "chain": "其他影城",
    "label": "親親戲院",
    "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:日日新影城",
+   "chain": "其他影城",
+   "label": "日日新影城",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -306,6 +306,13 @@
    "pages": 1
   },
   {
+   "key": "其他影城:麻豆戲院",
+   "chain": "其他影城",
+   "label": "麻豆戲院",
+   "status": "skipped-social",
+   "pages": 0
+  },
+  {
    "key": "其他影城:全美戲院",
    "chain": "其他影城",
    "label": "全美戲院",
@@ -313,9 +320,9 @@
    "pages": 1
   },
   {
-   "key": "其他影城:麻豆戲院",
+   "key": "其他影城:台鋁影城",
    "chain": "其他影城",
-   "label": "麻豆戲院",
+   "label": "台鋁影城",
    "status": "skipped-social",
    "pages": 0
   },
@@ -325,13 +332,6 @@
    "label": "高雄環球影城",
    "status": "ok",
    "pages": 4
-  },
-  {
-   "key": "其他影城:台鋁影城",
-   "chain": "其他影城",
-   "label": "台鋁影城",
-   "status": "skipped-social",
-   "pages": 0
   },
   {
    "key": "其他影城:高雄市電影館",
