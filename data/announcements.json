@@ -96,13 +96,6 @@
    "pages": 1
   },
   {
-   "key": "其他影城:微風影城",
-   "chain": "其他影城",
-   "label": "微風影城",
-   "status": "ok",
-   "pages": 2
-  },
-  {
    "key": "其他影城:誠品電影院",
    "chain": "其他影城",
    "label": "誠品電影院",
@@ -110,11 +103,11 @@
    "pages": 1
   },
   {
-   "key": "其他影城:哈拉影城",
+   "key": "其他影城:微風影城",
    "chain": "其他影城",
-   "label": "哈拉影城",
+   "label": "微風影城",
    "status": "ok",
-   "pages": 1
+   "pages": 2
   },
   {
    "key": "其他影城:總督影城",
@@ -122,6 +115,13 @@
    "label": "總督影城",
    "status": "ok",
    "pages": 2
+  },
+  {
+   "key": "其他影城:哈拉影城",
+   "chain": "其他影城",
+   "label": "哈拉影城",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "其他影城:真善美戲院",
@@ -180,18 +180,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:景美佳佳戲院",
-   "chain": "其他影城",
-   "label": "景美佳佳戲院",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:星橋國際影城",
    "chain": "其他影城",
    "label": "星橋國際影城",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "其他影城:景美佳佳戲院",
+   "chain": "其他影城",
+   "label": "景美佳佳戲院",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:威尼斯影城",
@@ -222,17 +222,17 @@
    "pages": 3
   },
   {
-   "key": "其他影城:日日新影城",
-   "chain": "其他影城",
-   "label": "日日新影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:親親戲院",
    "chain": "其他影城",
    "label": "親親戲院",
    "status": "error",
+   "pages": 1
+  },
+  {
+   "key": "其他影城:日日新影城",
+   "chain": "其他影城",
+   "label": "日日新影城",
+   "status": "ok",
    "pages": 1
   },
   {
@@ -257,18 +257,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:王牌映画影城",
-   "chain": "其他影城",
-   "label": "王牌映画影城",
-   "status": "ok",
-   "pages": 5
-  },
-  {
    "key": "其他影城:員林影城",
    "chain": "其他影城",
    "label": "員林影城",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:王牌映画影城",
+   "chain": "其他影城",
+   "label": "王牌映画影城",
+   "status": "ok",
+   "pages": 5
   },
   {
    "key": "其他影城:環球中華影城",
@@ -292,16 +292,16 @@
    "pages": 1
   },
   {
-   "key": "其他影城:嘉年華戲院",
+   "key": "其他影城:南台電影城",
    "chain": "其他影城",
-   "label": "嘉年華戲院",
+   "label": "南台電影城",
    "status": "error",
    "pages": 1
   },
   {
-   "key": "其他影城:南台電影城",
+   "key": "其他影城:嘉年華戲院",
    "chain": "其他影城",
-   "label": "南台電影城",
+   "label": "嘉年華戲院",
    "status": "error",
    "pages": 1
   },
