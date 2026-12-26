@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "chain": "美麗華",
+   "label": "美麗華",
+   "key": "美麗華",
+   "kind": "once",
+   "at": "2026-12-29T18:00",
+   "text": "*** 12/29(二)18:00後開放 12/31-01/05 數位版、Dolby Cinem",
+   "rangeFrom": "2026-12-31",
+   "rangeTo": "2027-01-05",
+   "source": "https://www.miramarcinemas.tw/Home/startordertime"
+  },
+  {
+   "chain": "美麗華",
+   "label": "美麗華",
+   "key": "美麗華",
+   "kind": "once",
+   "at": "2027-01-04T18:00",
+   "text": "購票服務 01/04(一)18:00後開放 01/06-01/14 數位版、Dolby Cinem",
+   "rangeFrom": "2027-01-06",
+   "rangeTo": "2027-01-14",
+   "source": "https://www.miramarcinemas.tw/Home/startordertime"
+  },
+  {
+   "chain": "美麗華",
+   "label": "美麗華",
+   "key": "美麗華",
+   "kind": "once",
+   "at": "2027-01-13T18:00",
+   "text": "購票服務 01/13(一)18:00後開放 01/15-01/21 數位版、Dolby Cinem",
+   "rangeFrom": "2027-01-15",
+   "rangeTo": "2027-01-21",
+   "source": "https://www.miramarcinemas.tw/Home/startordertime"
+  },
+  {
    "chain": "美麗新",
    "label": "美麗新",
    "key": "美麗新",
@@ -37,7 +70,7 @@
    "chain": "美麗華",
    "label": "美麗華",
    "status": "ok",
-   "pages": 1
+   "pages": 5
   },
   {
    "key": "美麗新",
@@ -173,18 +206,18 @@
    "pages": 3
   },
   {
-   "key": "其他影城:國家電影及視聽文化中心",
-   "chain": "其他影城",
-   "label": "國家電影及視聽文化中心",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:景美佳佳戲院",
    "chain": "其他影城",
    "label": "景美佳佳戲院",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:國家電影及視聽文化中心",
+   "chain": "其他影城",
+   "label": "國家電影及視聽文化中心",
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "其他影城:星橋國際影城",
@@ -257,18 +290,18 @@
    "pages": 0
   },
   {
-   "key": "其他影城:王牌映画影城",
-   "chain": "其他影城",
-   "label": "王牌映画影城",
-   "status": "ok",
-   "pages": 5
-  },
-  {
    "key": "其他影城:員林影城",
    "chain": "其他影城",
    "label": "員林影城",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:王牌映画影城",
+   "chain": "其他影城",
+   "label": "王牌映画影城",
+   "status": "ok",
+   "pages": 5
   },
   {
    "key": "其他影城:環球中華影城",
@@ -302,7 +335,7 @@
    "key": "其他影城:南台電影城",
    "chain": "其他影城",
    "label": "南台電影城",
-   "status": "error",
+   "status": "ok",
    "pages": 1
   },
   {

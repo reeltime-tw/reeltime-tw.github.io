@@ -43,6 +43,44 @@
    ]
   },
   {
+   "name": "公布 美麗華",
+   "chains": [
+    "美麗華"
+   ],
+   "triggers": [
+    {
+     "kind": "once",
+     "at": "2026-12-29T18:00",
+     "reason": "官網公告「*** 12/29(二)18:00後開放 12/31-01/05 數位版、Dol」",
+     "source": "https://www.miramarcinemas.tw/Home/startordertime",
+     "offsets": [
+      10,
+      45
+     ]
+    },
+    {
+     "kind": "once",
+     "at": "2027-01-04T18:00",
+     "reason": "官網公告「購票服務 01/04(一)18:00後開放 01/06-01/14 數位版、Do」",
+     "source": "https://www.miramarcinemas.tw/Home/startordertime",
+     "offsets": [
+      10,
+      45
+     ]
+    },
+    {
+     "kind": "once",
+     "at": "2027-01-13T18:00",
+     "reason": "官網公告「購票服務 01/13(一)18:00後開放 01/15-01/21 數位版、Do」",
+     "source": "https://www.miramarcinemas.tw/Home/startordertime",
+     "offsets": [
+      10,
+      45
+     ]
+    }
+   ]
+  },
+  {
    "name": "公布 美麗新",
    "chains": [
     "美麗新"
