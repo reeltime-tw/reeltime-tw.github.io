@@ -33,18 +33,18 @@
  ],
  "sources": [
   {
-   "key": "美麗華",
-   "chain": "美麗華",
-   "label": "美麗華",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "美麗新",
    "chain": "美麗新",
    "label": "美麗新",
    "status": "ok",
    "pages": 2
+  },
+  {
+   "key": "美麗華",
+   "chain": "美麗華",
+   "label": "美麗華",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "威秀",
