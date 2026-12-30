@@ -33,18 +33,18 @@
  ],
  "sources": [
   {
-   "key": "美麗新",
-   "chain": "美麗新",
-   "label": "美麗新",
-   "status": "ok",
-   "pages": 2
-  },
-  {
    "key": "美麗華",
    "chain": "美麗華",
    "label": "美麗華",
    "status": "ok",
    "pages": 1
+  },
+  {
+   "key": "美麗新",
+   "chain": "美麗新",
+   "label": "美麗新",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "威秀",
@@ -96,18 +96,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:微風影城",
-   "chain": "其他影城",
-   "label": "微風影城",
-   "status": "ok",
-   "pages": 2
-  },
-  {
    "key": "其他影城:誠品電影院",
    "chain": "其他影城",
    "label": "誠品電影院",
    "status": "error",
    "pages": 1
+  },
+  {
+   "key": "其他影城:微風影城",
+   "chain": "其他影城",
+   "label": "微風影城",
+   "status": "ok",
+   "pages": 2
   },
   {
    "key": "其他影城:總督影城",
@@ -313,18 +313,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:麻豆戲院",
-   "chain": "其他影城",
-   "label": "麻豆戲院",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:高雄環球影城",
    "chain": "其他影城",
    "label": "高雄環球影城",
    "status": "ok",
    "pages": 4
+  },
+  {
+   "key": "其他影城:麻豆戲院",
+   "chain": "其他影城",
+   "label": "麻豆戲院",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:台鋁影城",
