@@ -96,18 +96,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:誠品電影院",
-   "chain": "其他影城",
-   "label": "誠品電影院",
-   "status": "error",
-   "pages": 1
-  },
-  {
    "key": "其他影城:微風影城",
    "chain": "其他影城",
    "label": "微風影城",
    "status": "ok",
    "pages": 2
+  },
+  {
+   "key": "其他影城:誠品電影院",
+   "chain": "其他影城",
+   "label": "誠品電影院",
+   "status": "error",
+   "pages": 1
   },
   {
    "key": "其他影城:總督影城",
@@ -117,6 +117,13 @@
    "pages": 2
   },
   {
+   "key": "其他影城:哈拉影城",
+   "chain": "其他影城",
+   "label": "哈拉影城",
+   "status": "ok",
+   "pages": 1
+  },
+  {
    "key": "其他影城:真善美戲院",
    "chain": "其他影城",
    "label": "真善美戲院",
@@ -124,9 +131,9 @@
    "pages": 4
   },
   {
-   "key": "其他影城:哈拉影城",
+   "key": "其他影城:光點華山電影館",
    "chain": "其他影城",
-   "label": "哈拉影城",
+   "label": "光點華山電影館",
    "status": "ok",
    "pages": 1
   },
@@ -136,13 +143,6 @@
    "label": "百老匯影城公館店",
    "status": "ok",
    "pages": 3
-  },
-  {
-   "key": "其他影城:光點華山電影館",
-   "chain": "其他影城",
-   "label": "光點華山電影館",
-   "status": "ok",
-   "pages": 1
   },
   {
    "key": "其他影城:光點台北電影院",
@@ -236,13 +236,6 @@
    "pages": 1
   },
   {
-   "key": "其他影城:全球影城",
-   "chain": "其他影城",
-   "label": "全球影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:時代數位3D影城",
    "chain": "其他影城",
    "label": "時代數位3D影城",
@@ -250,11 +243,11 @@
    "pages": 2
   },
   {
-   "key": "其他影城:王牌映画影城",
+   "key": "其他影城:全球影城",
    "chain": "其他影城",
-   "label": "王牌映画影城",
+   "label": "全球影城",
    "status": "ok",
-   "pages": 5
+   "pages": 1
   },
   {
    "key": "其他影城:中山73影視藝文空間",
@@ -269,6 +262,13 @@
    "label": "員林影城",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:王牌映画影城",
+   "chain": "其他影城",
+   "label": "王牌映画影城",
+   "status": "ok",
+   "pages": 5
   },
   {
    "key": "其他影城:環球中華影城",
@@ -327,18 +327,18 @@
    "pages": 4
   },
   {
-   "key": "其他影城:台鋁影城",
-   "chain": "其他影城",
-   "label": "台鋁影城",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:高雄市電影館",
    "chain": "其他影城",
    "label": "高雄市電影館",
    "status": "ok",
    "pages": 5
+  },
+  {
+   "key": "其他影城:台鋁影城",
+   "chain": "其他影城",
+   "label": "台鋁影城",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:內惟藝術中心",
