@@ -180,18 +180,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:星橋國際影城",
-   "chain": "其他影城",
-   "label": "星橋國際影城",
-   "status": "ok",
-   "pages": 1
-  },
-  {
    "key": "其他影城:景美佳佳戲院",
    "chain": "其他影城",
    "label": "景美佳佳戲院",
    "status": "skipped-social",
    "pages": 0
+  },
+  {
+   "key": "其他影城:星橋國際影城",
+   "chain": "其他影城",
+   "label": "星橋國際影城",
+   "status": "ok",
+   "pages": 1
   },
   {
    "key": "其他影城:威尼斯影城",
@@ -306,18 +306,18 @@
    "pages": 1
   },
   {
-   "key": "其他影城:麻豆戲院",
-   "chain": "其他影城",
-   "label": "麻豆戲院",
-   "status": "skipped-social",
-   "pages": 0
-  },
-  {
    "key": "其他影城:全美戲院",
    "chain": "其他影城",
    "label": "全美戲院",
    "status": "error",
    "pages": 1
+  },
+  {
+   "key": "其他影城:麻豆戲院",
+   "chain": "其他影城",
+   "label": "麻豆戲院",
+   "status": "skipped-social",
+   "pages": 0
   },
   {
    "key": "其他影城:高雄環球影城",
